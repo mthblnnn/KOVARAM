@@ -4,13 +4,21 @@ KOVARAM monitors physical memory on Windows and selectively trims idle backgroun
 
 [Download KOVARAM for Windows x64](https://github.com/mthblnnn/KOVARAM/releases/latest/download/Kovaram.exe)
 
-![KOVARAM dashboard with live memory readings and the active plugin](images/dashboard.png)
+![KOVA RAM dashboard with live memory readings and plugin controls](images/dashboard.png)
 
 ## Installation and updates
 
 Download Kovaram.exe for Windows 10 or 11 x64. The runtime is included. Run the executable and choose **Install the plugin** to enable monitoring at sign-in.
 
 The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup and every six hours. When a newer stable release appears, it opens the dashboard once for that version. Choose **Update available**, download and run the new executable, then choose **Update the plugin**.
+
+## Changes in 1.1.1
+
+The dashboard brings back the outlined K, the two-line headline and the animated circular mark. Memory readings, plugin actions and CPU and GPU controls now share one column. The footer keeps contact credits visible and opens release notes inside the main window.
+
+The screenshots in the repository show the complete Windows window at startup and on the dashboard, including its rounded corners.
+
+Download Kovaram.exe for Windows x64, run it and select **Update the plugin** if prompted.
 
 ## Changes in 1.1.0
 
@@ -42,7 +50,7 @@ The plugin installs under %LOCALAPPDATA%/Programs/Kovaram/Plugin. Recent activit
 
 ## Verify the download
 
-SHA-256 for version 1.1.0: `b2e79e252a1ef8dcd66f896a1c83845902c60dc3723e8cde3b4c69a5fd182b60`
+SHA-256 for version 1.1.1: `0cfe208f224abff8d2e94320fbc6d72ec6c3593b7c8585dccb3e78bf13d5fbf7`
 
 ## Contact
 
