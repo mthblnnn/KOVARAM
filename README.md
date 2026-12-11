@@ -1,4 +1,4 @@
-# KOVARAM
+# KOVA RAM
 
 KOVARAM monitors physical memory on Windows and selectively trims idle background helpers when memory pressure persists.
 
@@ -12,9 +12,19 @@ Download Kovaram.exe for Windows 10 or 11 x64. The runtime is included. Run the 
 
 The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup and every six hours. When a newer stable release appears, it opens the dashboard once for that version. Choose **Update available**, download and run the new executable, then choose **Update the plugin**.
 
+## Changes in 1.1.0
+
+KOVA RAM 1.1.0 adds the angular violet K to the window and tray, an animated dashboard mark, rounded window corners, redesigned controls and visible contact credits.
+
+**Clear standby cache** requests the Windows standby-list purge directly. Windows asks for administrator approval. Standby pages already count as available memory, so clearing them may leave available RAM unchanged and can require Windows to read data again. Automatic monitoring continues to use the selective background policy.
+
+CPU and GPU scheduling are independently switchable from the dashboard or tray. Both options start off. These controls affect temporary scheduling priority during automatic passes.
+
+Download Kovaram.exe for Windows x64, run it, then use **Update the plugin** if prompted.
+
 ## Using the tray plugin
 
-Close the dashboard to keep the plugin running. Right-click the tray icon to open KOVARAM, free resources or stop monitoring for the session. Open the dashboard to restart a stopped plugin. **Release notes** shows the changes included in the installed version.
+Close the dashboard to keep the plugin running. Right-click the tray icon to open KOVARAM, clear the standby cache or stop monitoring for the session. Open the dashboard to restart a stopped plugin. **Release notes** shows the changes included in the installed version.
 
 ## What happens under pressure
 
@@ -22,7 +32,7 @@ The plugin waits for three consecutive pressure readings and allows at least thr
 
 Each pass handles at most one eligible process. After a trim, KOVARAM measures resident memory again after 5.5 seconds. It gives the executable ten minutes before another attempt, or thirty minutes if the initial gain was small or more than half of the released memory returned. Windows controls how long pages stay out of memory.
 
-Under pressure, a busy eligible helper may briefly yield CPU and GPU scheduling priority. The plugin attempts to restore its previous priorities within five seconds. This manages scheduling and does not clear GPU memory. **Free resources** runs a manual check and reports when no helper qualifies.
+Under pressure, a busy eligible helper may briefly yield CPU and GPU scheduling priority. The plugin attempts to restore its previous priorities within five seconds. This manages scheduling and does not clear GPU memory. **Clear standby cache** explicitly asks Windows to purge standby pages, with administrator approval. This manual action works independently of the automatic pressure threshold.
 
 ![Startup and system detection](images/startup.png)
 
@@ -32,7 +42,7 @@ The plugin installs under %LOCALAPPDATA%/Programs/Kovaram/Plugin. Recent activit
 
 ## Verify the download
 
-SHA-256 for version 1.0.0: `720b7755728e3eee37acc36c9354dc3da01db4d7c7bed8ded3ae01545eacc21e`
+SHA-256 for version 1.1.0: `b2e79e252a1ef8dcd66f896a1c83845902c60dc3723e8cde3b4c69a5fd182b60`
 
 ## Contact
 
