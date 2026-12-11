@@ -12,6 +12,14 @@ Download Kovaram.exe for Windows 10 or 11 x64. The runtime is included. Run the 
 
 The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup and every six hours. When a newer stable release appears, it opens the dashboard once for that version. Choose **Update available**, download and run the new executable, then choose **Update the plugin**.
 
+## Changes in 1.4.0
+
+Manual cleanup now reports each command as it runs. The dashboard shows actual step progress and measured changes in RAM in use, available RAM and standby cache. The numbers are system readings and can move in either direction while other apps work.
+
+Starting cleanup from the tray uses the same dashboard. The animated K stays in the same position while startup becomes the dashboard. The header controls sit closer to the window edges, and the background now uses a restrained dark gradient.
+
+Download Kovaram.exe for Windows x64, run it and select **Update the plugin** if prompted.
+
 ## Changes in 1.3.1
 
 The new dial shows live CPU load with a needle that moves between samples. The illuminated outer ring shows how much physical memory is in use. During startup, the needle follows the setup progress.
@@ -90,7 +98,7 @@ The plugin installs under %LOCALAPPDATA%/Programs/Kovaram/Plugin. Recent activit
 
 ## Verify the download
 
-SHA-256 for version 1.3.1: `b108ba06e41c8f17b048126c6762fe8b186ce6d1e66d0262e82f5b8bd68e910a`
+SHA-256 for version 1.4.0: `7351db0a9651be53409ad8cf7e7fff417a4348c1d7f9091290d91c23ab7202c4`
 
 ## Contact
 
