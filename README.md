@@ -1,4 +1,4 @@
-# KOVA RAM
+# Optimize PC Usage | KovaRam
 
 KOVARAM monitors physical memory on Windows and selectively trims idle background helpers when memory pressure persists.
 
@@ -11,6 +11,12 @@ KOVARAM monitors physical memory on Windows and selectively trims idle backgroun
 Download Kovaram.exe for Windows 10 or 11 x64. The runtime is included. Run the executable and choose **Install the plugin** to enable monitoring at sign-in.
 
 The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup and every six hours. When a newer stable release appears, it opens the dashboard once for that version. Choose **Update available**, download and run the new executable, then choose **Update the plugin**.
+
+## Changes in 1.3.1
+
+The new dial shows live CPU load with a needle that moves between samples. The illuminated outer ring shows how much physical memory is in use. During startup, the needle follows the setup progress.
+
+Download Kovaram.exe for Windows x64, run it and select **Update the plugin** if prompted.
 
 ## Changes in 1.3.0
 
@@ -84,7 +90,7 @@ The plugin installs under %LOCALAPPDATA%/Programs/Kovaram/Plugin. Recent activit
 
 ## Verify the download
 
-SHA-256 for version 1.3.0: `53719b8a8ea2b81e84e1c57fa03e1df34f6104cb0cdb2c1d6b845bdffd6c9af9`
+SHA-256 for version 1.3.1: `b108ba06e41c8f17b048126c6762fe8b186ce6d1e66d0262e82f5b8bd68e910a`
 
 ## Contact
 
