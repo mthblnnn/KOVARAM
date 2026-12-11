@@ -12,6 +12,16 @@ Download Kovaram.exe for Windows 10 or 11 x64. The runtime is included. Run the 
 
 The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup and every six hours. When a newer stable release appears, it opens the dashboard once for that version. Choose **Update available**, download and run the new executable, then choose **Update the plugin**.
 
+## Changes in 1.3.0
+
+**Run full cleanup** runs the five Windows memory commands in sequence from the dashboard or tray. Approve Windows once to run the batch. The operation reports failed steps after it finishes. **Memory tools** also makes each command available individually.
+
+The background plugin keeps separate pressure thresholds for memory, CPU and GPU. When CPU or GPU scheduling is enabled, sustained high utilization can trigger a temporary priority reduction for one recognized background helper that contributes to the load. Games, Discord and other applications outside the helper list are excluded from those automatic actions.
+
+The dashboard now groups plugin status and memory pressure, uses an animated activity ring, and lets you browse release notes at your own pace. Startup traces the background K and shows preparation steps. Window controls show their icons on hover and fade during window changes.
+
+Download Kovaram.exe for Windows x64, run it and select **Update the plugin** if prompted.
+
 ## Changes in 1.2.0
 
 **Memory tools** is available in the dashboard and tray menu. Each command runs separately and requests administrator approval where needed.
@@ -56,7 +66,7 @@ Download Kovaram.exe for Windows x64, run it, then use **Update the plugin** if 
 
 ## Using the tray plugin
 
-Close the dashboard to keep the plugin running. Right-click the tray icon to open KOVARAM, open **Memory tools** or stop monitoring for the session. Open the dashboard to restart a stopped plugin. The dashboard cycles through recent release notes. Open **History** for the complete list.
+Close the dashboard to keep the plugin running. Right-click the tray icon to open KOVARAM, open **Memory tools** or stop monitoring for the session. Open the dashboard to restart a stopped plugin. Use the arrows on the dashboard to browse the release notes. Open **History** for the complete list.
 
 ## What happens under pressure
 
@@ -74,7 +84,7 @@ The plugin installs under %LOCALAPPDATA%/Programs/Kovaram/Plugin. Recent activit
 
 ## Verify the download
 
-SHA-256 for version 1.2.0: `93a9cabfe92fc9bb8a0fe8fcff15f2022bb46aa6a6456e985a02db5a2ae116b9`
+SHA-256 for version 1.3.0: `53719b8a8ea2b81e84e1c57fa03e1df34f6104cb0cdb2c1d6b845bdffd6c9af9`
 
 ## Contact
 
