@@ -12,6 +12,22 @@ Download Kovaram.exe for Windows 10 or 11 x64. The runtime is included. Run the 
 
 The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup and every six hours. When a newer stable release appears, it opens the dashboard once for that version. Choose **Update available**, download and run the new executable, then choose **Update the plugin**.
 
+## Changes in 1.2.0
+
+**Memory tools** is available in the dashboard and tray menu. Each command runs separately and requests administrator approval where needed.
+
+- Empty working sets
+- Empty system working set
+- Empty modified page list
+- Empty standby list
+- Empty priority 0 standby list
+
+The working-set command can reclaim resident pages from running applications and services. Applications may need to load those pages again. Automatic background passes keep their separate, selective behavior.
+
+The dashboard now shows live CPU utilization and the busiest GPU engine, above the independent scheduling controls. Values come from Windows performance counters. A dash indicates a reading is unavailable.
+
+Download Kovaram.exe for Windows x64, run it and select **Update the plugin** if prompted.
+
 ## Changes in 1.1.2
 
 The dashboard now shows release notes as soon as it opens. The notes advance every eight seconds and return to the newest entry after the oldest one. Use the arrows to browse, pause to keep a note on screen, or open **History** to read the complete scrollable list.
@@ -40,7 +56,7 @@ Download Kovaram.exe for Windows x64, run it, then use **Update the plugin** if 
 
 ## Using the tray plugin
 
-Close the dashboard to keep the plugin running. Right-click the tray icon to open KOVARAM, clear the standby cache or stop monitoring for the session. Open the dashboard to restart a stopped plugin. The dashboard cycles through recent release notes. Open **History** for the complete list.
+Close the dashboard to keep the plugin running. Right-click the tray icon to open KOVARAM, open **Memory tools** or stop monitoring for the session. Open the dashboard to restart a stopped plugin. The dashboard cycles through recent release notes. Open **History** for the complete list.
 
 ## What happens under pressure
 
@@ -48,7 +64,7 @@ The plugin waits for three consecutive pressure readings and allows at least thr
 
 Each pass handles at most one eligible process. After a trim, KOVARAM measures resident memory again after 5.5 seconds. It gives the executable ten minutes before another attempt, or thirty minutes if the initial gain was small or more than half of the released memory returned. Windows controls how long pages stay out of memory.
 
-Under pressure, a busy eligible helper may briefly yield CPU and GPU scheduling priority. The plugin attempts to restore its previous priorities within five seconds. This manages scheduling and does not clear GPU memory. **Clear standby cache** explicitly asks Windows to purge standby pages, with administrator approval. This manual action works independently of the automatic pressure threshold.
+Under pressure, a busy eligible helper may briefly yield CPU and GPU scheduling priority. The plugin attempts to restore its previous priorities within five seconds. This manages scheduling and does not clear GPU memory. The five **Memory tools** commands are manual and work independently of the automatic pressure threshold.
 
 ![Startup and system detection](images/startup.png)
 
@@ -58,7 +74,7 @@ The plugin installs under %LOCALAPPDATA%/Programs/Kovaram/Plugin. Recent activit
 
 ## Verify the download
 
-SHA-256 for version 1.1.2: `1b725ae25a8c9e0ba431229c4abe083c5d471c7e568baea7bae7ad95d117a1a7`
+SHA-256 for version 1.2.0: `93a9cabfe92fc9bb8a0fe8fcff15f2022bb46aa6a6456e985a02db5a2ae116b9`
 
 ## Contact
 
