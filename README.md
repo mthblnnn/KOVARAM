@@ -12,6 +12,14 @@ Download Kovaram.exe for Windows 10 or 11 x64. The runtime is included. Run the 
 
 The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup and every six hours. When a newer stable release appears, it opens the dashboard once for that version. Choose **Update available**, download and run the new executable, then choose **Update the plugin**.
 
+## Changes in 1.1.2
+
+The dashboard now shows release notes as soon as it opens. The notes advance every eight seconds and return to the newest entry after the oldest one. Use the arrows to browse, pause to keep a note on screen, or open **History** to read the complete scrollable list.
+
+Command icons identify plugin actions, standby-cache cleanup, download and update actions, and CPU and GPU scheduling. The footer has distinct Discord and Instagram icons with the handle **mth.blnn** under each label.
+
+Download Kovaram.exe for Windows x64, run it and select **Update the plugin** if prompted.
+
 ## Changes in 1.1.1
 
 The dashboard brings back the outlined K, the two-line headline and the animated circular mark. Memory readings, plugin actions and CPU and GPU controls now share one column. The footer keeps contact credits visible and opens release notes inside the main window.
@@ -32,7 +40,7 @@ Download Kovaram.exe for Windows x64, run it, then use **Update the plugin** if 
 
 ## Using the tray plugin
 
-Close the dashboard to keep the plugin running. Right-click the tray icon to open KOVARAM, clear the standby cache or stop monitoring for the session. Open the dashboard to restart a stopped plugin. **Release notes** shows the changes included in the installed version.
+Close the dashboard to keep the plugin running. Right-click the tray icon to open KOVARAM, clear the standby cache or stop monitoring for the session. Open the dashboard to restart a stopped plugin. The dashboard cycles through recent release notes. Open **History** for the complete list.
 
 ## What happens under pressure
 
@@ -50,7 +58,7 @@ The plugin installs under %LOCALAPPDATA%/Programs/Kovaram/Plugin. Recent activit
 
 ## Verify the download
 
-SHA-256 for version 1.1.1: `0cfe208f224abff8d2e94320fbc6d72ec6c3593b7c8585dccb3e78bf13d5fbf7`
+SHA-256 for version 1.1.2: `1b725ae25a8c9e0ba431229c4abe083c5d471c7e568baea7bae7ad95d117a1a7`
 
 ## Contact
 
