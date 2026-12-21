@@ -10,7 +10,13 @@ KOVARAM monitors physical memory on Windows and selectively trims idle backgroun
 
 Download Kovaram.exe for Windows 10 or 11 x64. The runtime is included. Run the executable and choose **Install the plugin** to enable monitoring at sign-in.
 
-The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup and every six hours. When a newer stable release appears, it opens the dashboard once for that version. Choose **Update available**, download and run the new executable, then choose **Update the plugin**.
+The first public release includes live pressure readings, a standalone tray plugin, manual optimization, temporary CPU and GPU scheduling adjustments for eligible background helpers, and dated release notes. The plugin checks GitHub at startup, every six hours, and on demand from its tray menu. When a newer stable release appears, the dashboard offers it. Choose **Update available**: KOVARAM downloads the release, verifies its size, SHA-256 and file version, installs it and restarts. An older executable is never installed or kept.
+
+## Changes in 1.5.1
+
+Updates now install themselves instead of only opening GitHub. The app detects the latest release, verifies the downloaded executable, replaces every managed copy through a detached installer and restarts. A newer copy can no longer be replaced by an older one, and a newer executable closes an older running instance instead of silently showing its window. The window design is unchanged.
+
+Download Kovaram.exe for Windows x64, run it and select **Update the plugin** if prompted.
 
 ## Changes in 1.4.1
 
@@ -104,7 +110,18 @@ The plugin installs under %LOCALAPPDATA%/Programs/Kovaram/Plugin. Recent activit
 
 ## Verify the download
 
-SHA-256 for version 1.4.1: `d6ead6e8c57862ab1e044865190d22d6d0a00343d0a0583bf6cb34392bf2c8ed`
+SHA-256 for version 1.5.1: `7e75bb2ab434e5bea0c46497421ca65dc8c416510e38c87620f6ae35f271e307`
+
+## Build from source
+
+The source in this repository targets Windows 10/11 x64 with the .NET 11 SDK and WinForms.
+
+```powershell
+dotnet build .\Kovaram.csproj -c Release
+dotnet publish .\Kovaram.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o .\dist
+```
+
+The version lives in `<Version>` inside `Kovaram.csproj`. Increment it before publishing a GitHub release: the app compares it with the release tag and refuses anything older.
 
 ## Contact
 

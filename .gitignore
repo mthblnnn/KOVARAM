@@ -1,0 +1,11 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# Outils de travail
+tools/*.png
+
+# Distribution
+dist/
